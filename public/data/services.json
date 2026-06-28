@@ -1,0 +1,44 @@
+[
+  {
+    "id": "1",
+    "slug": "commercial-construction",
+    "title": "Commercial Construction",
+    "shortDescription": "High-performance office and retail spaces built for the modern workforce.",
+    "fullDescription": "We deliver state-of-the-art commercial buildings that blend architectural excellence with functional design. Our comprehensive approach ensures that every project meets the highest standards of safety, sustainability, and aesthetic appeal.",
+    "image": "https://images.unsplash.com/photo-1486406146926-c627a92ad1ab?q=80&w=1080&auto=format&fit=crop",
+    "features": [
+      "End-to-end project management",
+      "Sustainable building practices",
+      "Advanced structural engineering",
+      "Interior fit-outs"
+    ]
+  },
+  {
+    "id": "2",
+    "slug": "structural-engineering",
+    "title": "Structural Engineering",
+    "shortDescription": "Precision engineering ensuring longevity, stability, and safety.",
+    "fullDescription": "Our engineering team provides robust structural solutions for complex architectural challenges. We focus on integrity and innovation, utilizing the latest materials and techniques to create enduring structures.",
+    "image": "https://images.unsplash.com/photo-1503387762-592deb58ef4e?q=80&w=1080&auto=format&fit=crop",
+    "features": [
+      "Seismic retrofitting",
+      "Load-bearing analysis",
+      "Foundation design",
+      "Material testing"
+    ]
+  },
+  {
+    "id": "3",
+    "slug": "urban-infrastructure",
+    "title": "Urban Infrastructure",
+    "shortDescription": "Developing the frameworks that support thriving modern cities.",
+    "fullDescription": "From transit systems to public plazas, we build the infrastructure that connects communities. Our urban projects prioritize resilience and long-term civic value.",
+    "image": "https://images.unsplash.com/photo-1518005020951-eccb494ad742?q=80&w=1080&auto=format&fit=crop",
+    "features": [
+      "Public transportation hubs",
+      "Bridge construction",
+      "Utility networks",
+      "Civic spaces"
+    ]
+  }
+]

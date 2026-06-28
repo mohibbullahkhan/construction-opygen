@@ -1,0 +1,23 @@
+[
+  {
+    "id": "1",
+    "quote": "Halvern & Co. brought a level of precision and discipline to the project that fundamentally changed how we view construction partnerships. The end result is nothing short of a masterpiece.",
+    "name": "Sarah Jenkins",
+    "role": "Director of Development, Apex Holdings",
+    "image": "/images/testimonials/sarah.jpg"
+  },
+  {
+    "id": "2",
+    "quote": "Their structural engineering expertise allowed us to push architectural boundaries without ever compromising on safety or timeline.",
+    "name": "Marcus Thorne",
+    "role": "Principal Architect, Thorne Design Group",
+    "image": "/images/testimonials/marcus.jpg"
+  },
+  {
+    "id": "3",
+    "quote": "A truly premium experience from day one. The communication, the craftsmanship, and the attention to detail are unmatched in the industry.",
+    "name": "Elena Rostova",
+    "role": "City Planner, Metropolis",
+    "image": "/images/testimonials/elena.jpg"
+  }
+]
