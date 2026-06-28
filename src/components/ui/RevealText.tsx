@@ -40,10 +40,8 @@ export function RevealText({ children, className, delay = 0, as: Component = "di
     },
   };
 
-  const MotionComponent = motion(Component);
-
   return (
-    <MotionComponent
+    <motion.div
       ref={ref}
       className={cn("flex flex-wrap overflow-hidden", className)}
       variants={container}
@@ -57,6 +55,6 @@ export function RevealText({ children, className, delay = 0, as: Component = "di
           </motion.span>
         </span>
       ))}
-    </MotionComponent>
+    </motion.div>
   );
 }

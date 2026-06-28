@@ -1,7 +1,7 @@
 "use client";
 
 import React, { useEffect, useState } from "react";
-import { motion, useMotionValue, useSpring } from "framer-motion";
+import { motion, useMotionValue, useSpring as framerUseSpring } from "framer-motion";
 
 export function CustomCursor() {
   const [isVisible, setIsVisible] = useState(false);
@@ -13,14 +13,14 @@ export function CustomCursor() {
 
   // Smooth springs for the cursor
   const springConfig = { damping: 25, stiffness: 300, mass: 0.5 };
-  const cursorXSpring = useSpring(cursorX, springConfig);
-  const cursorYSpring = useSpring(cursorY, springConfig);
+  const cursorXSpring = framerUseSpring(cursorX, springConfig);
+  const cursorYSpring = framerUseSpring(cursorY, springConfig);
 
   useEffect(() => {
     // Only show custom cursor on non-touch devices
     if (window.matchMedia("(pointer: coarse)").matches) return;
     
-    setIsVisible(true);
+    const timeout = setTimeout(() => setIsVisible(true), 0);
 
     const moveCursor = (e: MouseEvent) => {
       cursorX.set(e.clientX);

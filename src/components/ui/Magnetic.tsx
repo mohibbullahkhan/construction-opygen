@@ -12,7 +12,6 @@ export function Magnetic({ children, pull = 20 }: MagneticProps) {
   const ref = useRef<HTMLDivElement>(null);
   
   const springConfig = { damping: 15, stiffness: 150, mass: 0.1 };
-  const [position, setPosition] = useState({ x: 0, y: 0 });
 
   const x = useSpring(0, springConfig);
   const y = useSpring(0, springConfig);
